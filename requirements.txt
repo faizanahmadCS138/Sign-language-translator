@@ -1,0 +1,9 @@
+flask
+opencv-python
+mediapipe
+scikit-learn
+numpy
+pandas
+joblib
+tensorflow
+kagglehub
